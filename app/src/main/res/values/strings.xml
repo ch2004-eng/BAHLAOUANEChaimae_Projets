@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MoviesApp Bahlaouane</string>
+    <string name="search_hint">Rechercher un film...</string>
+    <string name="watch_trailer">Voir la bande-annonce</string>
+    <string name="overview">Synopsis</string>
+    <string name="nearby_cinemas">Cinémas à proximité</string>
+    <string name="error_network">Erreur réseau</string>
+    <string name="error_parsing">Erreur de lecture des données</string>
+    <string name="no_trailer">Bande-annonce non disponible</string>
+    <string name="details">Détails</string>
+    <string name="no_favorites">Aucun favori pour le moment</string>
+    <string name="no_movies_found">Aucun film trouvé</string>
+    <string name="no_search_results">Aucun résultat pour votre recherche</string>
+</resources>
